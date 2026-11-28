@@ -1,0 +1,6 @@
+{
+  "name": "LOVE QURAN",
+  "description": "Connect with the Words of Allah. A free, immersive Quran audio streaming and reading experience with scenic moving backgrounds, 100+ authentic reciters, playlists, and insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
